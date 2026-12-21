@@ -492,11 +492,11 @@
 		"wide"	 "628"
 		"tall"	 "468"
 
-		"MaxDeathNotices" "8" // 1 KF
+		"MaxDeathNotices" "10" // 1 KF
 		"IconScale"		"0.35"
 		"LineHeight"	"8" // 3 KF
 		"LineSpacing"	"0" // 4 KF
-		"CornerRadius"	"0" // 2 KF
+		"CornerRadius"	"2" // 2 KF
 		"RightJustify"	"1"	// If 1, draw notices from the right
 		
 		"TextFont"		"Default" // 5 KF

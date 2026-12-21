@@ -24,8 +24,8 @@ Scheme
 		"G_LightGrey"			"180 180 180 255" // Metal color in build/destroy menu
 		"G_HealthBarBg"			"0 0 0 220" // Target health bg
 		"G_CurrencyBad"			"255 60 60 255" // Red currency in MvM
-		"G_TransparentMenuBG"	"227 44 44 0" // Transparent menu color
-		"G_PanelBg"				"0 0 0 230" // Panel color
+		"G_TransparentMenuBG"	"112 112 112 69" // Transparent menu color
+		"G_PanelBg"				"0 0 0 255" // Panel color
 		"G_OpaquePanelBg"		"0 0 0 255" // Opaque Panel color
 		"G_Warning"				"255 0 0 255" // Warning color
 		"G_HealthValue"			"255 255 255 255" // Health value color
@@ -46,8 +46,8 @@ Scheme
 		"G_CustomBuildingStatusBg" 		"0 0 0 179" // Custom building status bg color
 		"G_TargetHealthValue" 			"255 255 255 255" // Target ID health value color
 		"G_TargetHealthValueShadow" 	"0 0 0 26" // Target ID health value shadow color
-		"G_Killfeed_Base"			"0 0 0 153" // Killfeed Base color
-		"G_Killfeed_Local"			"255 255 255 153" // Killfeed Local color
+		"G_Killfeed_Base"			"0 0 0 255" // Killfeed Base color
+		"G_Killfeed_Local"			"255 255 255 255" // Killfeed Local color
 		"G_CenteredMetalBg"			"0 0 30 64" // Centered metal background color
 		"G_CenteredUberchargeBg"	 "0 0 0 153" // Centered ubercharge meter background color
 		"G_BrownBg"					"46 43 42 220"
@@ -65,21 +65,21 @@ Scheme
 		"G_FooterText"				"255 255 255 255" // Footer text color
 		"G_DimmFooterText"			"255 255 255 120" // Dimm Footer text color
 		"G_OuterBorder"				"255 255 255 255" // Outer border color
-		"G_InnerBorder"				"118 0 255 0" // Inner border color
+		"G_InnerBorder"				"255 255 255 255" // Inner border color
 		"G_KillfeedBlue"			"0 96 255 255" // Killfeed blue text
 		"G_KillfeedRed"				"255 32 0 255" // Killfeed red text
 		"G_KillfeedIcon"			"255 255 255 255" // Killfeed icon color
 		"G_CustomHealthValue"		"120 120 120 255"
-		"G_MainMenuOverlay"			"0 0 0 77" // Main Menu overlay color
-		"G_MainMenuPanel"			"0 51 64 0" // Main Menu panel color
+		"G_MainMenuOverlay"			"0 0 0 64" // Main Menu overlay color
+		"G_MainMenuPanel"			"0 0 0 102" // Main Menu panel color
 		"G_MainMenuButton"			"0 0 0 255" // Main Menu button color
 		"G_MainMenuButtonHover"		"54 132 255 255" // Main Menu hovered button color
 		"G_MainMenuButtonFg"		"255 255 255 255" // Main Menu button text color
 		"G_MainMenuButtonHoverFg"	"242 255 0 255" // Main Menu hovered button text color
-		"G_MainMenuShader" 			"0 0 0 0" // Main Menu shader color
+		"G_MainMenuShader" 			"0 0 0 156" // Main Menu shader color
 		"G_BackpackItemBg"			"11 11 11 255" // Backpack item bg color
-		"G_LoadoutItemBg"			"0 41 31 255" // Loadout item bg color
-		"G_MenuBg"					"15 0 26 255" // Menu bg color
+		"G_LoadoutItemBg"			"9 0 22 255" // Loadout item bg color
+		"G_MenuBg"					"0 0 0 255" // Menu bg color
 		"G_MenuText"				"255 255 255 255" // Menu text color
 		"G_InputText"				"0 0 0 255" // Input text color
 		"G_DimmInputText"			"0 0 0 100" // Dimm Input text color
@@ -94,10 +94,10 @@ Scheme
 		"G_MiniButtonBg"			"50 50 50 255" // Mini button bg color
 		"G_MiniButtonHoverBg"		"10 10 10 255" // Mini button hover bg color
 		"G_GhostWhite"				"255 255 255 210"
-		"G_ItemMeterBg"				"0 0 0 204" // Item meter bg
-		"G_ItemMeterBorder"			"0 0 0 128" // Item meter border color
+		"G_ItemMeterBg"				"0 0 0 255" // Item meter bg
+		"G_ItemMeterBorder"			"255 255 255 0" // Item meter border color
 		"G_MenuShader"				"15 0 36 255" // Menu shader color
-		"G_XPBar"					"202 0 255 255" // XP Bar color
+		"G_XPBar"					"228 126 255 255" // XP Bar color
 		"G_ItemEffectMeterLineColor"	"120 120 120 130"
 		"G_MvmLobbyPanelBg"			"40 40 40 255"
 		"G_MvmLobbyPanelText"		"220 220 220 255"
