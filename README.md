@@ -42,3 +42,15 @@ of it.
 ``` sh
   scb -f -F fsr -w 1920 -h 1080 -W 1920 -H 1080 --force-grab-cursor --
 ```
+
+## Assets, resources and credits
+
+[mastercomfig - MIT](https://comfig.app/)
+[Flat Textures, revised - MIT](https://gamebanana.com/mods/749068/)
+
+Valve, Team Fortress 2, and Source branding remain Valve's trademarks.
+This project isn't affiliated with or endorsed by Valve.
+
+## Suggested mods
+
+[No Bodygroups](https://gamebanana.com/mods/634558)
