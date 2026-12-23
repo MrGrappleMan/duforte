@@ -1,5 +1,7 @@
 # DuForte
 
+[![AI Disclosure: ai-assisted](https://img.shields.io/badge/AI_Disclosure-ai--assisted-6B7280?style=flat-square&labelColor=20232a)](https://github.com/dcondrey/ai-disclosure-badges/blob/main/docs/ai-assisted.md)
+
 A TF2 config for improving performance, responsiveness and stability
 
 ## ⚙️ Install

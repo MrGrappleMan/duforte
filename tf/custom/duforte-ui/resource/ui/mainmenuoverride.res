@@ -10,14 +10,14 @@
 		"zpos"			"0"
 		"wide"			"f0"
 		"tall"			"480"
-		
+
 		"update_url"	"http://store.steampowered.com/news/?filter=updates&appids=440"
 		"blog_url"		"http://www.teamfortress.com/"
-		
+
 		"button_x_offset"	"-285"
 		"button_y"			"120"
 		"button_y_delta"	"5"
-		
+
 		"button_kv"
 		{
 			"xpos"			"0"
@@ -48,18 +48,18 @@
 				"default"		"1"
 				"sound_depressed"	"UI/buttonclick.wav"
 				"sound_released"	"UI/buttonclickrelease.wav"
-				
+
 				"border_default"	"MainMenuButtonDefault"
 				"border_armed"		"MainMenuButtonArmed"
 				"paintbackground"	"0"
-				
+
 				"defaultFgColor_override" "46 43 42 255"
 				"armedFgColor_override" "80 80 80 255"
 				"depressedFgColor_override" "46 43 42 255"
-				
+
 				"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 				"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-				
+
 				"SubImage"
 				{
 					"ControlName"	"ImagePanel"
@@ -72,43 +72,43 @@
 					"visible"		"1"
 					"enabled"		"1"
 					"scaleImage"	"1"
-				}				
-			}		
+				}
+			}
 		}
-		
+
 		"SaxxySettings"
 		{
 			"xpos"			"0"
 			"ypos"			"0"
-			"zpos"			"-101"		
+			"zpos"			"-101"
 			"wide"			"f0"
 			"tall"			"480"
-			
+
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			
+
 			"flashbounds_x"	"50"
 			"flashbounds_y"	"65"
 			"flashbounds_w"	"250"
 			"flashbounds_h"	"120"
-			
+
 			"flashstartsize_min"	"8"
 			"flashstartsize_max"	"12"
-			
+
 			"flash_maxscale"		"4"
-			
+
 			"flash_lifelength_min"	".1"
 			"flash_lifelength_max"	".2"
-			
+
 			"curtain_anim_duration"		"4.0"
 			"curtain_open_time"		"2.8"
 			"flash_start_time"		"4.0"
-			
+
 			"initial_freakout_duration"		"15.0"
 			"clap_sound_duration"	"10.0"
-			
+
 			"CameraFlashSettings"
 			{
 				"visible"		"1"
@@ -118,8 +118,8 @@
 				"zpos"			"9"
 			}
 		}
-	}	
-	
+	}
+
 	"mouseoveritempanel"
 	{
 		"ControlName"	"CItemModelPanel"
@@ -135,13 +135,13 @@
 		"PaintBackgroundType"	"2"
 		"paintborder"	"1"
 		"border"		"MainMenuBGBorder"
-		
+
 		"text_ypos"			"20"
 		"text_center"		"1"
 		"model_hide"		"1"
 		"resize_to_text"	"1"
 		"padding_height"	"15"
-		
+
 		"attriblabel"
 		{
 			"font"			"ItemFontAttribLarge"
@@ -160,7 +160,7 @@
 			"centerwrap"	"1"
 		}
 	}
-	
+
 	"ColorOverlay"
 	{
 		"ControlName"	"EditablePanel"
@@ -174,7 +174,7 @@
 		"enabled"		"1"
 		"bgcolor_override"	"G_MainMenuOverlay"
 	}
-	
+
 	"Background"
 	{
 		"ControlName"	"ScalableImagePanel"
@@ -201,7 +201,7 @@
 			"wide"			"o1.6"
 			"tall"			"f0"
 		}
-		
+
 		if_halloween_0
 		{
 			"image"		"../console/title_team_halloween2011_widescreen"
@@ -223,7 +223,7 @@
 			"image"		"../console/title_team_halloween2015_widescreen"
 		}
 		if_halloween_5
-		{	
+		{
 			"image"		"../console/title_scream_fortress_2017_widescreen"
 		}
 		if_fullmoon
@@ -239,7 +239,7 @@
 			"image"		"../console/background_xmas2023_widescreen"
 		}
 	}
-					
+
 	"TFLogoImage"
 	{
 		"ControlName"		"ImagePanel"
@@ -255,7 +255,7 @@
 		"scaleImage"		"1"
 		"mouseinputenabled"	"0"
 	}
-	
+
 	"TFCharacterImage"
 	{
 		// "ControlName"	"ImagePanel"
@@ -269,7 +269,7 @@
 		"enabled"		"1" // 2 RMMC
 		"scaleImage"	"1"
 	}
-	
+
 	"RankModelPanel"
 	{
 		"ControlName"	"CPvPRankPanel"
@@ -285,7 +285,7 @@
 		"matchgroup"	"MatchGroup_Casual_12v12"
 		"show_progress"	"0"
 	}
-	
+
 	"CycleRankTypeButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -313,7 +313,7 @@
 		"sound_released"	"vo/null.mp3"
 		"actionsignallevel" "1"
 		"proportionaltoparent"	"1"
-				
+
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 		"paintbackground"	"1"
@@ -339,7 +339,7 @@
 			"proportionaltoparent"	"1"
 			"mouseinputenabled"	"0"
 			"keyboardinputenabled" "0"
-		}		
+		}
 	}
 
 	"RankTooltipPanel"
@@ -355,10 +355,10 @@
 		"proportionaltoparent"	"1"
 		"mouseinputenabled"	"1"
 		"image"			"info"
-		"scaleImage"	"1"	
+		"scaleImage"	"1"
 		"alpha"			"15"
 	}
-	
+
 	"RankPanel"
 	{
 		"ControlName"	"CPvPRankPanel"
@@ -377,7 +377,7 @@
 		"show_type"		"1"
 		"show_name"		"0"
 	}
-	
+
 	"RankBorder"
 	{
 		"ControlName"	"EditablePanel"
@@ -393,7 +393,7 @@
 		"border"		"FooterTextColorBorder"
 		"alpha"			"20"
 	}
-	
+
 	"NoGCMessage"
 	{
 		"ControlName"	"Label"
@@ -414,7 +414,7 @@
 		"labelText"		"#TF_MM_NoGC_Rank"
 		"textAlignment"	"north-west"
 		"use_proportional_insets"	"1"
-		
+
 		"pin_to_sibling"			"NoGCImage"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
@@ -435,12 +435,12 @@
 		"scaleImage"	"1"
 		"proportionaltoparent" "1"
 		"drawcolor" 	"G_FooterText"
-		
+
 		"pin_to_sibling"			"RankBorder"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"0"
 	}
-	
+
 	"G_MenuPanel"
 	{
 		"ControlName"	"EditablePanel"
@@ -453,7 +453,7 @@
 		"visible"		"1"
 		"bgcolor_override"	"G_MainMenuPanel"
 	}
-	
+
 	"G_BookmarkPanel"
 	{
 		"ControlName"	"EditablePanel"
@@ -465,12 +465,12 @@
 		"zpos"			"5"
 		"visible"		"1"
 		"bgcolor_override"	"G_MainMenuPanel"
-		
+
 		"pin_to_sibling"			"G_MenuPanel"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
 	}
-	
+
 	"CharacterSetupButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -487,7 +487,7 @@
 		"navDown"		"GeneralStoreButton"
 		"navRight"		"Notifications_ShowButtonPanel"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"G_MenuPanel"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"0"
@@ -527,7 +527,7 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -540,7 +540,7 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
+			}
 		}
 	}
 
@@ -561,7 +561,7 @@
 		"navDown"		"G_SettingsButton"
 		"navRight"		"Notifications_ShowButtonPanel"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"CharacterSetupButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
@@ -600,7 +600,7 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -613,7 +613,7 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
+			}
 		}
 	}
 
@@ -627,9 +627,9 @@
 		"wide"			"0"
 		"tall"			"0"
 		"visible"		"0"
-		"enabled"		"0"		
+		"enabled"		"0"
 	}
-	
+
 	"G_SettingsButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -675,7 +675,7 @@
 		"pin_to_sibling"			"GeneralStoreButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
-		
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -689,9 +689,9 @@
 			"enabled"		"1"
 			"scaleImage"	"1"
 			"image"			"glyph_options"
-		}				
+		}
 	}
-	
+
 	"TF2SettingsButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -709,7 +709,7 @@
 		"navDown"		"Bookmark_1"
 		"navRight"		"Notifications_ShowButtonPanel"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"G_SettingsButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
@@ -748,7 +748,7 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -761,11 +761,11 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
+			}
 		}
 	}
-	
-	
+
+
 	"TooltipPanel"
 	{
 		"ControlName"	"EditablePanel"
@@ -778,7 +778,7 @@
 		"visible"		"0"
 		"PaintBackgroundType"	"2"
 		"border"		"MainMenuBGBorder"
-		
+
 		"TipSubLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -798,7 +798,7 @@
 			"fgcolor_override"	"G_White"
 			"wrap"			"1"
 		}
-		
+
 		"TipLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -839,7 +839,7 @@
 		"navLeft"		"CharacterSetupButton"
 		"navRight"		"WatchStreamButton"
 		"navToRelay"	"Notifications_ShowButtonPanel_SB"
-		
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -854,8 +854,8 @@
 			"image"			"glyph_achievements"
 			"scaleImage"	"1"
 			"drawcolor" 	"G_Highlight"
-		}				
-		
+		}
+
 		"Notifications_CountLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -876,7 +876,7 @@
 			"border"			"SharpMainMenuButtonArmed"
 			"Alpha"			"0"
 		}
-	
+
 		"Notifications_ShowButtonPanel_SB"
 		{
 			"ControlName"	"CExImageButton"
@@ -909,7 +909,7 @@
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
 			"border_default"	"SharpMainMenuButton"
 			"border_armed"		"SharpMainMenuButtonArmed"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -927,7 +927,7 @@
 			}
 		}
 	}
-	
+
 	"WatchStreamButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -942,11 +942,11 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"0"
-		
+
 		"pin_to_sibling"			"Notifications_ShowButtonPanel"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
-		
+
 		"navUp"			"Notifications_Panel"
 		"navLeft"		"CharacterSetupButton"
 		"navRight"		"MOTD_ShowButtonPanel_SB"
@@ -978,7 +978,7 @@
 			"sound_released"	"vo/null.mp3"
 			"actionsignallevel" "2"
 			"proportionaltoparent"	"1"
-				
+
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"paintbackground"	"0"
@@ -1023,11 +1023,11 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"0"
-		
+
 		"pin_to_sibling"			"WatchStreamButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
-		
+
 		"navUp"			"Notifications_Panel"
 		"navLeft"		"MOTD_ShowButtonPanel_SB"
 		"navToRelay"	"SubButton"
@@ -1058,7 +1058,7 @@
 			"sound_released"	"vo/null.mp3"
 			"actionsignallevel" "2"
 			"proportionaltoparent"	"1"
-				
+
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"paintbackground"	"0"
@@ -1085,10 +1085,10 @@
 				"proportionaltoparent"	"1"
 				"mouseinputenabled"	"0"
 				"keyboardinputenabled" "0"
-			}		
+			}
 		}
 	}
-	
+
 	"MOTD_ShowButtonPanel"
 	{
 		"ControlName"	"EditablePanel"
@@ -1102,7 +1102,7 @@
 		"pinCorner"		"3"
 		"visible"		"1"
 		"enabled"		"1"
-		
+
 		"pin_to_sibling"			"WatchStreamButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
@@ -1112,7 +1112,7 @@
 		"navLeft"		"WatchStreamButton"			// when a sub element can't nav left it will pass through this
 		"navRight"		"QuestLogButton"			// pass through when naving right to this or the fully displayed MOTD
 		"navToRelay"	"MOTD_ShowButtonPanel_SB"	// when naving to this it auto navs to this child instead
-		
+
 		"MOTD_ShowButtonPanel_SB"
 		{
 			"ControlName"	"CExImageButton"
@@ -1164,7 +1164,7 @@
 			}
 		}
 	}
-	
+
 	"MOTD_Panel"
 	{
 		"ControlName"	"EditablePanel"
@@ -1182,7 +1182,7 @@
 		"navLeft"		"WatchStreamButton"		// when a sub element can't nav left it will pass through this
 		"navRight"		"QuestLogButton"		// when a sub element can't nav left it will pass through this
 		"navToRelay"	"MOTD_URLButton"		// when naving to this it auto navs to this child instead
-		
+
 		"MOTD_HeaderContainer"
 		{
 			"ControlName"	"EditablePanel"
@@ -1194,7 +1194,7 @@
 			"visible"		"1"
 			"mouseinputenabled"	"0"
 			"border"		"SharpMainMenuButtonArmed"
-			
+
 			"MOTD_HeaderLabel"
 			{
 				"ControlName"	"CExLabel"
@@ -1215,7 +1215,7 @@
 				"bgcolor_override"	"0 0 0 0"
 			}
 		}
-		
+
 		"MOTD_CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -1244,18 +1244,18 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"Command"		"motd_hide"
-			
+
 			"paintbackground"	"0"
-			
+
 			//"defaultFgColor_override" "80 80 80 255"
 			//"armedFgColor_override" "46 43 42 255"
 			"defaultFgColor_override" "46 43 42 255"
 			"armedFgColor_override" "80 80 80 255"
 			"depressedFgColor_override" "46 43 42 255"
-			
+
 			"image_drawcolor"	"115 67 35 255"
 			"image_armedcolor"	"100 58 30 255"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -1269,8 +1269,8 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}	
+			}
+		}
 
 		"MOTD_HeaderIcon"
 		{
@@ -1286,7 +1286,7 @@
 			"image"			"class_icons/filter_all_motd"
 			"scaleImage"	"1"
 		}
-			
+
 		"MOTD_TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -1306,7 +1306,7 @@
 			"fgcolor"		"30 30 30 255"
 			"wrap"			"1"
 		}
-		
+
 		"MOTD_Label"
 		{
 			"ControlName"	"CExLabel"
@@ -1325,7 +1325,7 @@
 			"enabled"		"1"
 			"fgcolor"		"40 40 40 255"
 		}
-		
+
 		"MOTD_TitleImageBg"
 		{
 			"ControlName"	"ImagePanel"
@@ -1340,7 +1340,7 @@
 			"image"			"item_bg"
 			"scaleImage"	"1"
 		}
-		
+
 		"MOTD_TitleImageContainer"
 		{
 			"ControlName"	"EditablePanel"
@@ -1351,7 +1351,7 @@
 			"wide"			"250"
 			"tall"			"151"
 			"visible"		"1"
-			
+
 			"MOTD_TitleImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -1367,7 +1367,7 @@
 				"scaleImage"	"0"
 			}
 		}
-			
+
 		"MOTD_TextScroller"
 		{
 			"ControlName"	"ScrollableEditablePanel"
@@ -1378,7 +1378,7 @@
 			"tall"			"83"
 			"PaintBackgroundType"	"2"
 			"fgcolor_override"	"40 40 40 255"
-			
+
 			"MOTD_TextPanel"
 			{
 				"ControlName"	"EditablePanel"
@@ -1389,7 +1389,7 @@
 				"tall"			"300"
 				"visible"		"1"
 				"PaintBackgroundType"	"2"
-			
+
 				"MOTD_TextLabel"
 				{
 					"ControlName"	"CExLabel"
@@ -1410,7 +1410,7 @@
 				}
 			}
 		}
-		
+
 		"MOTD_URLButton"
 		{
 			"ControlName"	"CExButton"
@@ -1444,10 +1444,10 @@
 
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			
 
-		}	
-		
+
+		}
+
 		"MOTD_PrevButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -1477,10 +1477,10 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"paintbackground" "0"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-		
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -1495,8 +1495,8 @@
 				"image"			"blog_back"
 				"scaleImage"	"1"
 			}
-		}		
-		
+		}
+
 		"MOTD_NextButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -1526,10 +1526,10 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"paintbackground" "0"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-		
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -1546,7 +1546,7 @@
 			}
 		}
 	}
-	
+
 	"Notifications_Panel"
 	{
 		"ControlName"	"EditablePanel"
@@ -1566,7 +1566,7 @@
 		"navLeft"		"Notifications_ShowButtonPanel"
 		"navRight"		"MOTD_ShowButtonPanel"
 		"navToRelay"	"Notifications_CloseButton"
-		
+
 		"Notifications_CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -1594,10 +1594,10 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"paintbackground"	"0"
 
-			
+
 			"image_drawcolor"	"40 40 40 255"
 			"image_armedcolor"	"30 30 30 255"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -1611,9 +1611,9 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}		
-	
+			}
+		}
+
 		"Notifications_TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -1633,7 +1633,7 @@
 			"fgcolor_override"	"30 30 30 255"
 			"wrap"			"0"
 		}
-		
+
 		"Notifications_Scroller"
 		{
 			"ControlName"	"ScrollableEditablePanel"
@@ -1645,7 +1645,7 @@
 			"PaintBackgroundType"	"0"
 			"bgcolor_override"	"0 0 0 0"
 			"fgcolor_override"	"40 40 40 255"
-			
+
 			"Notifications_Control"
 			{
 				"ControlName"	"CMainMenuNotificationsControl"
@@ -1658,7 +1658,7 @@
 			}
 		}
 	}
-	
+
 	"G_Wall"
 	{
 		"ControlName"	"EditablePanel"
@@ -1675,7 +1675,7 @@
 		"paintbackground"	"1"
 		"bgcolor_override"	"G_MainMenuShader"
 	}
-	
+
 	"CompetitiveAccessInfoPanel"
 	{
 		"ControlName"	"CCompetitiveAccessInfoPanel"
@@ -1687,7 +1687,7 @@
 		"tall"			"f0"
 		"visible"		"0"
 	}
-	
+
 	"G_FriendsPanel"
 	{
 		"ControlName"	"EditablePanel"
@@ -1699,7 +1699,7 @@
 		"zpos"			"5"
 		"visible"		"1"	// HFLFMM
 		"bgcolor_override"	"G_MainMenuPanel"
-		
+
 		"pin_to_sibling"			"G_BookmarkPanel"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
@@ -1717,7 +1717,7 @@
 		"visible"		"1"	// HFLFMM
 		"enabled"		"1"	// HFLFMM
 		"border"		"NoBorder"
-		
+
 		"pin_to_sibling"			"G_FriendsPanel"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"0"
@@ -1799,14 +1799,14 @@
 				{
 					"fgcolor_override"	"G_MainMenuButton"
 				}
-		
+
 				"UpButton"
 				{
 					"ControlName"	"Button"
 					"FieldName"		"UpButton"
 					"visible"		"0"
 				}
-		
+
 				"DownButton"
 				{
 					"ControlName"	"Button"
@@ -1825,8 +1825,8 @@
 			"zpos"			"499"
 			"wide"			"f20"
 			"tall"			"110"
-			"visible"		"0"	
-			"enabled"		"0"	
+			"visible"		"0"
+			"enabled"		"0"
 			"PaintBackgroundType"	"0"
 			"proportionaltoparent"	"1"
 			"mouseinputenabled"	"0"
@@ -1834,7 +1834,7 @@
 			"bgcolor_override"	"0 0 0 0"
 		}
 	}
-	
+
 	"SafeMode"
 	{
 		"ControlName"	"EditablePanel"
@@ -1880,7 +1880,7 @@
 				"textinsetx"	"20"
 				"fgcolor_override"	"235 227 203 255"
 			}
-	
+
 			"SaveSettingsButton"
 			{
 				"ControlName"	"CExButton"
@@ -1907,17 +1907,17 @@
 				"proportionaltoparent"	"1"
 				"command"		"safemode_save_settings"
 				"actionsignallevel"	"3"
-			
+
 				"border_default"	"MainMenuButtonDefault"
 				"border_armed"		"MainMenuButtonArmed"
 				"paintbackground"	"0"
-			
+
 				"defaultFgColor_override" "46 43 42 255"
 				"armedFgColor_override" "235 226 202 255"
 				"depressedFgColor_override" "46 43 42 255"
 			}
 
-	
+
 			"LeaveSafeModeButton"
 			{
 				"ControlName"	"CExButton"
@@ -1944,11 +1944,11 @@
 				"proportionaltoparent"	"1"
 				"command"		"safemode_leave"
 				"actionsignallevel"	"3"
-			
+
 				"border_default"	"MainMenuButtonDefault"
 				"border_armed"		"MainMenuButtonArmed"
 				"paintbackground"	"0"
-			
+
 				"defaultFgColor_override" "46 43 42 255"
 				"armedFgColor_override" "235 226 202 255"
 				"depressedFgColor_override" "46 43 42 255"
@@ -1994,7 +1994,7 @@
 		}
 
 	} // SafeMode
-	
+
 	"ShowPromoCodesButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -2017,18 +2017,18 @@
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 		"command"		"showpromocodes"
-		
+
 		"border_default"	"MainMenuButtonDefault"
 		"border_armed"		"MainMenuButtonArmed"
 		"paintbackground"	"0"
-		
+
 		"defaultFgColor_override" "46 43 42 255"
 		"armedFgColor_override" "80 80 80 255"
 		"depressedFgColor_override" "46 43 42 255"
 	}
-	
+
 	// Wide bookmark buttons
-	
+
 	"Bookmark_1"
 	{
 		"ControlName"	"CExButton"
@@ -2064,9 +2064,9 @@
 		"border_default"	"SharpMainMenuButton"
 		"border_armed"		"SharpMainMenuButtonArmed"
 		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"			
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
+
 	"Bookmark_2"
 	{
 		"ControlName"	"CExButton"
@@ -2077,7 +2077,7 @@
 		"tall"			"20"
 		"zpos"			"11"
 		"visible"		"1" // 1 BM2
-		"Command"		"engine hud_reloadscheme; snd_restart; record fix; stop" // 3 BM2
+		"Command"		"engine hud_reloadscheme; snd_restart; record fix; stop; clear" // 3 BM2
 		"PaintBackgroundType"	"2"
 		"paintborder"	"1"
 		"border"		"NoBorder"
@@ -2102,9 +2102,9 @@
 		"border_default"	"SharpMainMenuButton"
 		"border_armed"		"SharpMainMenuButtonArmed"
 		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"			
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
+
 	"Bookmark_3"
 	{
 		"ControlName"	"CExButton"
@@ -2139,11 +2139,11 @@
 		"border_default"	"SharpMainMenuButton"
 		"border_armed"		"SharpMainMenuButtonArmed"
 		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"			
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
+
 	// Small bookmark buttons
-	
+
  	"Bookmark_1"
  	{
  		"ControlName"	"CExButton"
@@ -2179,9 +2179,9 @@
  		"border_default"	"SharpMainMenuButton"
  		"border_armed"		"SharpMainMenuButtonArmed"
  		"sound_depressed"	"UI/buttonclick.wav"
- 		"sound_released"	"UI/buttonclickrelease.wav"			
+ 		"sound_released"	"UI/buttonclickrelease.wav"
  	}
-	
+
  	"Bookmark_2"
  	{
  		"ControlName"	"CExButton"
@@ -2192,7 +2192,7 @@
  		"tall"			"20"
  		"zpos"			"11"
  		"visible"		"1" // 1 BM2
- 		"Command"		"engine hud_reloadscheme; snd_restart; record fix; stop" // 3 BM2
+ 		"Command"		"engine hud_reloadscheme; snd_restart; record fix; stop; clear" // 3 BM2
  		"PaintBackgroundType"	"2"
  		"paintborder"	"1"
  		"border"		"NoBorder"
@@ -2218,9 +2218,9 @@
  		"border_default"	"SharpMainMenuButton"
  		"border_armed"		"SharpMainMenuButtonArmed"
  		"sound_depressed"	"UI/buttonclick.wav"
- 		"sound_released"	"UI/buttonclickrelease.wav"			
+ 		"sound_released"	"UI/buttonclickrelease.wav"
  	}
-	
+
  	"Bookmark_3"
  	{
  		"ControlName"	"CExButton"
@@ -2256,9 +2256,9 @@
  		"border_default"	"SharpMainMenuButton"
  		"border_armed"		"SharpMainMenuButtonArmed"
  		"sound_depressed"	"UI/buttonclick.wav"
- 		"sound_released"	"UI/buttonclickrelease.wav"			
+ 		"sound_released"	"UI/buttonclickrelease.wav"
  	}
-	
+
 	"Bookmark_4"
 	{
 		"ControlName"	"CExButton"
@@ -2295,9 +2295,9 @@
 		"border_default"	"SharpMainMenuButton"
 		"border_armed"		"SharpMainMenuButtonArmed"
 		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"			
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
+
 	"Bookmark_5"
 	{
 		"ControlName"	"CExButton"
@@ -2332,9 +2332,9 @@
 		"border_default"	"SharpMainMenuButton"
 		"border_armed"		"SharpMainMenuButtonArmed"
 		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"			
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
+
 	"Bookmark_6"
 	{
 		"ControlName"	"CExButton"
@@ -2370,12 +2370,12 @@
 		"border_default"	"SharpMainMenuButton"
 		"border_armed"		"SharpMainMenuButtonArmed"
 		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"			
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
-	
+
+
 	// FOOTER
-	
+
 	"BackgroundFooter"
 	{
 		"ControlName"	"EditablePanel"
@@ -2389,8 +2389,8 @@
 		"enabled"		"1"
 		"paintbackground"	"1"
 		"bgcolor_override"	"G_Footer"
-	}	
-	
+	}
+
 	"FooterLine"
 	{
 		"ControlName"	"EditablePanel"
@@ -2405,7 +2405,7 @@
 		"paintbackground"	"1"
 		"bgcolor_override"	"G_Highlight"
 	}
-	
+
 	"FooterButtonsPanel"
 	{
 		"ControlName"	"EditablePanel"
@@ -2421,7 +2421,7 @@
 		"border"		"FooterTextColorBorder"
 		"alpha"			"15"
 	}
-	
+
 	"NewUserForumsButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -2443,7 +2443,7 @@
 		"brighttext"	"0"
 		"default"		"1"
 		"Command"		"view_newuser_forums"
-		
+
 		"pin_to_sibling"			"FooterButtonsPanel"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"0"
@@ -2455,14 +2455,14 @@
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 		"PaintBackgroundType" "0"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Footer text color
 		"image_armedcolor"	"255 255 255 255" // Footer text color
-		
+
 		"defaultBgColor_override" 	"0 0 0 0"
 		"armedBgColor_override" 	"0 0 0 0"
 		"depressedBgColor_override" "0 0 0 0"
-				
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -2476,9 +2476,9 @@
 			"enabled"		"1"
 			"image"			"glyph_tutorial"
 			"scaleImage"	"1"
-		}				
-	}		
-	
+		}
+	}
+
 	"AchievementsButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -2504,7 +2504,7 @@
 		"navUp"			"SteamWorkshopButton"
 		"navLeft"		"NewUserForumsButton"
 		"navRight"		"CommentaryButton"
-		
+
 		"pin_to_sibling"			"NewUserForumsButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
@@ -2512,14 +2512,14 @@
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 		//"border_default"	"MainMenuSubButtonBorder"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Footer text color
 		"image_armedcolor"	"255 255 255 255" // Footer text color
-		
+
 		"defaultBgColor_override" 	"0 0 0 0"
 		"armedBgColor_override" 	"0 0 0 0"
 		"depressedBgColor_override" "0 0 0 0"
-				
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -2533,9 +2533,9 @@
 			"enabled"		"1"
 			"image"			"glyph_achievements"
 			"scaleImage"	"1"
-		}				
-	}		
-	
+		}
+	}
+
 	"CommentaryButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -2561,21 +2561,21 @@
 		"navUp"			"SteamWorkshopButton"
 		"navLeft"		"AchievementsButton"
 		"navRight"		"CoachPlayersButton"
-		
+
 		"pin_to_sibling"			"AchievementsButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
 
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Footer text color
 		"image_armedcolor"	"255 255 255 255" // Footer text color
-		
+
 		"defaultBgColor_override" 	"0 0 0 0"
 		"armedBgColor_override" 	"0 0 0 0"
 		"depressedBgColor_override" "0 0 0 0"
-				
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -2589,9 +2589,9 @@
 			"enabled"		"1"
 			"image"			"glyph_forums"
 			"scaleImage"	"1"
-		}				
-	}		
-	
+		}
+	}
+
 	"CoachPlayersButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -2616,21 +2616,21 @@
 
 		"navLeft"		"CommentaryButton"
 		"navRight"		"ReplayButton"
-		
+
 		"pin_to_sibling"			"CommentaryButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
 
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Footer text color
 		"image_armedcolor"	"255 255 255 255" // Footer text color
-		
+
 		"defaultBgColor_override" 	"0 0 0 0"
 		"armedBgColor_override" 	"0 0 0 0"
 		"depressedBgColor_override" "0 0 0 0"
-				
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -2644,9 +2644,9 @@
 			"enabled"		"1"
 			"image"			"glyph_commentary"
 			"scaleImage"	"1"
-		}				
+		}
 	}
-	
+
 	"ReplayButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -2671,21 +2671,21 @@
 
 		"navLeft"		"CoachPlayersButton"
 		"navRight"		"WorkshopButton"
-		
+
 		"pin_to_sibling"			"CoachPlayersButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
 
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Footer text color
 		"image_armedcolor"	"255 255 255 255" // Footer text color
-		
+
 		"defaultBgColor_override" 	"0 0 0 0"
 		"armedBgColor_override" 	"0 0 0 0"
 		"depressedBgColor_override" "0 0 0 0"
-				
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -2699,7 +2699,7 @@
 			"enabled"		"1"
 			"image"			"glyph_tv"
 			"scaleImage"	"1"
-		}				
+		}
 	}
 
 	"WorkshopButton"
@@ -2727,21 +2727,21 @@
 		"navUp"			"VRModeButton"
 		"navLeft"		"ReplayButton"
 		"navRight"		"ReportBugButton"
-		
+
 		"pin_to_sibling"			"ReplayButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
 
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Footer text color
 		"image_armedcolor"	"255 255 255 255" // Footer text color
-		
+
 		"defaultBgColor_override" 	"0 0 0 0"
 		"armedBgColor_override" 	"0 0 0 0"
 		"depressedBgColor_override" "0 0 0 0"
-		
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -2755,9 +2755,9 @@
 			"enabled"		"1"
 			"image"			"glyph_steamworkshop"
 			"scaleImage"	"1"
-		}				
+		}
 	}
-	
+
 	"ReportBugButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -2782,21 +2782,21 @@
 
 		"navLeft"		"WorkshopButton"
 		"navRight"		"SettingsButton"
-		
+
 		"pin_to_sibling"			"WorkshopButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
 
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Footer text color
 		"image_armedcolor"	"255 255 255 255" // Footer text color
-		
+
 		"defaultBgColor_override" 	"0 0 0 0"
 		"armedBgColor_override" 	"0 0 0 0"
 		"depressedBgColor_override" "0 0 0 0"
-				
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -2810,9 +2810,9 @@
 			"enabled"		"1"
 			"image"			"glyph_bug"
 			"scaleImage"	"1"
-		}				
+		}
 	}
-	
+
 // ToonHUD Buttons
 
 	"ConsoleButton"
@@ -2830,11 +2830,11 @@
 		"navLeft"		"TF2SettingsButton"
 		"navRight"		"HUDDefaultModeButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"ReportBugButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
-		
+
 		"SubButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -2858,11 +2858,11 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Footer text color
 			"image_armedcolor"	"255 255 255 255" // Footer text color
-			
+
 			"defaultBgColor_override" 	"0 0 0 0"
 			"armedBgColor_override" 	"0 0 0 0"
 			"depressedBgColor_override" "0 0 0 0"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -2875,10 +2875,10 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
-	
+
 	"HUDDefaultModeButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -2894,11 +2894,11 @@
 		"navLeft"		"ConsoleButton"
 		"navRight"		"HUDCenteredModeButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"ConsoleButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
-		
+
 		"SubButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -2922,11 +2922,11 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Footer text color
 			"image_armedcolor"	"255 255 255 255" // Footer text color
-			
+
 			"defaultBgColor_override" 	"0 0 0 0"
 			"armedBgColor_override" 	"0 0 0 0"
 			"depressedBgColor_override" "0 0 0 0"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -2939,10 +2939,10 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
-	
+
 	"HUDCenteredModeButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -2958,11 +2958,11 @@
 		"navLeft"		"HUDDefaultModeButton"
 		"navRight"		"ReloadHUDButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"HUDDefaultModeButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
-		
+
 		"SubButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -2986,11 +2986,11 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Footer text color
 			"image_armedcolor"	"255 255 255 255" // Footer text color
-			
+
 			"defaultBgColor_override" 	"0 0 0 0"
 			"armedBgColor_override" 	"0 0 0 0"
 			"depressedBgColor_override" "0 0 0 0"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3003,10 +3003,10 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
-	
+
 	"ReloadHUDButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -3022,11 +3022,11 @@
 		"navLeft"		"HUDCenteredModeButton"
 		"navRight"		"ToonHUDButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"HUDCenteredModeButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
-		
+
 		"SubButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -3050,11 +3050,11 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Footer text color
 			"image_armedcolor"	"255 255 255 255" // Footer text color
-			
+
 			"defaultBgColor_override" 	"0 0 0 0"
 			"armedBgColor_override" 	"0 0 0 0"
 			"depressedBgColor_override" "0 0 0 0"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3067,10 +3067,10 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
-	
+
 	"ToonHUDButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -3086,11 +3086,11 @@
 		"navLeft"		"ReloadHUDButton"
 		"navRight"		"QuitButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"ReloadHUDButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
-		
+
 		"SubButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -3114,11 +3114,11 @@
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"image_drawcolor"	"255 255 255 255" // Footer text color
 			"image_armedcolor"	"255 255 255 255" // Footer text color
-			
+
 			"defaultBgColor_override" 	"0 0 0 0"
 			"armedBgColor_override" 	"0 0 0 0"
 			"depressedBgColor_override" "0 0 0 0"
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3131,11 +3131,11 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
 
-	
+
 // # ----------
 
 
@@ -3152,7 +3152,7 @@
 		"PaintBackgroundType"	"2"
 		"border"		"MainMenuBGBorder"
 	}
-	
+
 	"VRModeButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -3187,19 +3187,19 @@
 			"default"		"1"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			"allcaps"		"1" 
-			
+			"allcaps"		"1"
+
 			"border_default"	"SharpMainMenuButton"
 			"border_armed"		"SharpMainMenuButtonArmed"
 			"paintbackground"	"0"
-			
+
 			"defaultFgColor_override" 	"G_MainMenuButtonFg"
 			"armedFgColor_override" 	"G_MainMenuButtonHoverFg"
 			"depressedFgColor_override" "G_MainMenuButtonHoverFg"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3212,11 +3212,11 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleImage"	"1"
-			}			
+			}
 		}
 	}
 
-	
+
 	"ReportPlayerButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -3231,7 +3231,7 @@
 		"navUp"			"ResumeGameButton"
 		"navDown"		"CallVoteButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"G_MenuPanel"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"1"
@@ -3259,15 +3259,15 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"proportionaltoparent"	"1"
-			
+
 			"paintbackground"	"0"
-			"paintborder"		"1"	
+			"paintborder"		"1"
 			"border_default"	"SharpMainMenuButton"
 			"border_armed"		"SharpMainMenuButtonArmed"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3282,7 +3282,7 @@
 				"image"			"glyph_create"
 				"scaleImage"	"1"
 				"proportionaltoparent"	"1"
-			}				
+			}
 		}
 	}
 
@@ -3299,7 +3299,7 @@
 		"navUp"			"ReportPlayerButton"
 		"navDown"		"MutePlayersButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"ReportPlayerButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
@@ -3327,15 +3327,15 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"proportionaltoparent"	"1"
-			
+
 			"paintbackground"	"0"
-			"paintborder"		"1"	
+			"paintborder"		"1"
 			"border_default"	"SharpMainMenuButton"
 			"border_armed"		"SharpMainMenuButtonArmed"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3350,10 +3350,10 @@
 				"image"			"glyph_create"
 				"scaleImage"	"1"
 				"proportionaltoparent"	"1"
-			}				
+			}
 		}
 	}
-	
+
 	"MutePlayersButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -3367,7 +3367,7 @@
 		"navUp"			"CallVoteButton"
 		"navDown"		"RequestCoachButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"CallVoteButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
@@ -3395,15 +3395,15 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"proportionaltoparent"	"1"
-			
+
 			"paintbackground"	"0"
-			"paintborder"		"1"	
+			"paintborder"		"1"
 			"border_default"	"SharpMainMenuButton"
 			"border_armed"		"SharpMainMenuButtonArmed"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3418,10 +3418,10 @@
 				"image"			"glyph_create"
 				"scaleImage"	"1"
 				"proportionaltoparent"	"1"
-			}				
+			}
 		}
 	}
-	
+
 	"RequestCoachButton"
 	{
 		"ControlName"	"EditablePanel"
@@ -3432,10 +3432,10 @@
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
-		
+
 		"navUp"			"MutePlayersButton"
 		"navToRelay"	"SubButton"
-		
+
 		"pin_to_sibling"			"MutePlayersButton"
 		"pin_corner_to_sibling"		"0"
 		"pin_to_sibling_corner"		"2"
@@ -3463,15 +3463,15 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"proportionaltoparent"	"1"
-			
+
 			"paintbackground"	"0"
-			"paintborder"		"1"	
+			"paintborder"		"1"
 			"border_default"	"SharpMainMenuButton"
 			"border_armed"		"SharpMainMenuButtonArmed"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3486,10 +3486,10 @@
 				"image"			"glyph_create"
 				"scaleImage"	"1"
 				"proportionaltoparent"	"1"
-			}				
+			}
 		}
 	}
-	
+
 	"BackToReplaysButton"
 	{
 		"ControlName"	"CExImageButton"
@@ -3515,10 +3515,10 @@
 		"Command"		"exitreplayeditor"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
-		
+
 		"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 		"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-		
+
 		"SubImage"
 		{
 			"ControlName"	"ImagePanel"
@@ -3532,9 +3532,9 @@
 			"enabled"		"1"
 			"scaleImage"	"1"
 			"image"			"glyph_quit"
-		}				
-	}			
-	
+		}
+	}
+
 	"TutorialHighlight"
 	{
 		"ControlName"	"CExplanationPopup"
@@ -3548,7 +3548,7 @@
 		"PaintBackgroundType"	"2"
 		"paintbackground" "0"
 		"border"		"MainMenuHighlightBorder"
-		
+
 		"start_x"		"c-85"
 		"start_y"		"185"
 		"start_wide"	"1"
@@ -3559,7 +3559,7 @@
 		"end_tall"		"120"
 		"callout_inparents_x"	"c-40"
 		"callout_inparents_y"	"195"
-		
+
 		"TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -3578,7 +3578,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"TextLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -3596,7 +3596,7 @@
 			"enabled"		"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"TutorialHighlightButton"
 		{
 			"ControlName"	"EditablePanel"
@@ -3606,7 +3606,7 @@
 			"wide"			"230"
 			"tall"			"26"
 			"visible"		"1"
-			
+
 			"SubButton"
 			{
 				"ControlName"	"CExImageButton"
@@ -3630,18 +3630,18 @@
 				"sound_released"	"UI/buttonclickrelease.wav"
 				"Command"		"tutorial"
 				"actionsignallevel"	"3"
-				
+
 				"border_default"	"MainMenuButtonDefault"
 				"border_armed"		"MainMenuButtonArmed"
 				"paintbackground"	"0"
-				
+
 				"defaultFgColor_override" "46 43 42 255"
 				"armedFgColor_override" "80 80 80 255"
 				"depressedFgColor_override" "46 43 42 255"
-				
+
 				"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 				"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-		
+
 				"SubImage"
 				{
 					"ControlName"	"ImagePanel"
@@ -3654,10 +3654,10 @@
 					"visible"		"1"
 					"enabled"		"1"
 					"scaleImage"	"1"
-				}				
-			}		
+				}
+			}
 		}
-		
+
 		"CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -3681,16 +3681,16 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"Command"		"close"
-			
+
 			"paintbackground"	"0"
-			
+
 			"defaultFgColor_override" "46 43 42 255"
 			"armedFgColor_override" "80 80 80 255"
 			"depressedFgColor_override" "46 43 42 255"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-			
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3704,10 +3704,10 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}		
-	}	
-	
+			}
+		}
+	}
+
 	"PracticeHighlight"
 	{
 		"ControlName"	"CExplanationPopup"
@@ -3719,7 +3719,7 @@
 		"PaintBackgroundType"	"2"
 		"paintbackground" "0"
 		"border"		"MainMenuHighlightBorder"
-		
+
 		"start_x"		"c-85"
 		"start_y"		"185"
 		"start_wide"	"1"
@@ -3730,7 +3730,7 @@
 		"end_tall"		"120"
 		"callout_inparents_x"	"c-40"
 		"callout_inparents_y"	"195"
-		
+
 		"TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -3749,7 +3749,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"TextLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -3767,7 +3767,7 @@
 			"enabled"		"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"PracticeHighlightButton"
 		{
 			"ControlName"	"EditablePanel"
@@ -3777,7 +3777,7 @@
 			"wide"			"230"
 			"tall"			"26"
 			"visible"		"1"
-			
+
 			"SubButton"
 			{
 				"ControlName"	"CExImageButton"
@@ -3801,18 +3801,18 @@
 				"sound_released"	"UI/buttonclickrelease.wav"
 				"Command"		"offlinepractice"
 				"actionsignallevel"	"3"
-				
+
 				"border_default"	"MainMenuButtonDefault"
 				"border_armed"		"MainMenuButtonArmed"
 				"paintbackground"	"0"
-				
+
 				"defaultFgColor_override" "46 43 42 255"
 				"armedFgColor_override" "80 80 80 255"
 				"depressedFgColor_override" "46 43 42 255"
-				
+
 				"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 				"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-				
+
 				"SubImage"
 				{
 					"ControlName"	"ImagePanel"
@@ -3825,10 +3825,10 @@
 					"visible"		"1"
 					"enabled"		"1"
 					"scaleImage"	"1"
-				}				
-			}		
+				}
+			}
 		}
-		
+
 		"CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -3852,16 +3852,16 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"Command"		"close"
-			
+
 			"paintbackground"	"0"
-			
+
 			"defaultFgColor_override" "46 43 42 255"
 			"armedFgColor_override" "80 80 80 255"
 			"depressedFgColor_override" "46 43 42 255"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-				
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3875,10 +3875,10 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}		
-	}	
-	
+			}
+		}
+	}
+
 	"NewUserForumHighlight"
 	{
 		"ControlName"	"CExplanationPopup"
@@ -3892,7 +3892,7 @@
 		"PaintBackgroundType"	"2"
 		"paintbackground" "0"
 		"border"		"MainMenuHighlightBorder"
-		
+
 		"start_x"		"c-112"
 		"start_y"		"437"
 		"start_wide"	"1"
@@ -3903,7 +3903,7 @@
 		"end_tall"		"120"
 		"callout_inparents_x"	"c-116"
 		"callout_inparents_y"	"437"
-		
+
 		"TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -3922,7 +3922,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"TextLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -3941,7 +3941,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -3965,16 +3965,16 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"Command"		"close"
-			
+
 			"paintbackground"	"0"
-			
+
 			"defaultFgColor_override" "46 43 42 255"
 			"armedFgColor_override" "80 80 80 255"
 			"depressedFgColor_override" "46 43 42 255"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-				
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -3988,10 +3988,10 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}		
-	}	
-	
+			}
+		}
+	}
+
 	"OptionsHighlightPanel"
 	{
 		"ControlName"	"CExplanationPopup"
@@ -4005,7 +4005,7 @@
 		"PaintBackgroundType"	"2"
 		"paintbackground" "0"
 		"border"		"MainMenuHighlightBorder"
-		
+
 		"start_x"		"c238"
 		"start_y"		"437"
 		"start_wide"	"1"
@@ -4016,7 +4016,7 @@
 		"end_tall"		"120"
 		"callout_inparents_x"	"c240"
 		"callout_inparents_y"	"437"
-		
+
 		"TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -4035,7 +4035,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"TextLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -4054,7 +4054,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -4078,16 +4078,16 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"Command"		"close"
-			
+
 			"paintbackground"	"0"
-			
+
 			"defaultFgColor_override" "46 43 42 255"
 			"armedFgColor_override" "80 80 80 255"
 			"depressedFgColor_override" "46 43 42 255"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-				
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -4101,10 +4101,10 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
-	
+
 	"LoadoutHighlightPanel"
 	{
 		"ControlName"	"CExplanationPopup"
@@ -4118,7 +4118,7 @@
 		"PaintBackgroundType"	"2"
 		"paintbackground" "0"
 		"border"		"MainMenuHighlightBorder"
-		
+
 		"start_x"		"c-190"
 		"start_y"		"267"
 		"start_wide"	"1"
@@ -4129,7 +4129,7 @@
 		"end_tall"		"220"
 		"callout_inparents_x"	"c-163"
 		"callout_inparents_y"	"267"
-		
+
 		"TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -4148,7 +4148,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"TextLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -4167,7 +4167,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -4191,16 +4191,16 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"Command"		"close"
-			
+
 			"paintbackground"	"0"
-			
+
 			"defaultFgColor_override" "46 43 42 255"
 			"armedFgColor_override" "80 80 80 255"
 			"depressedFgColor_override" "46 43 42 255"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-				
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -4214,8 +4214,8 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
 
 	"WarHighlightPanel"
@@ -4231,7 +4231,7 @@
 		"PaintBackgroundType"	"2"
 		"paintbackground" "0"
 		"border"		"MainMenuHighlightBorder"
-		
+
 		"start_x"		"c20"
 		"start_y"		"285"
 		"start_wide"	"250"
@@ -4242,7 +4242,7 @@
 		"end_tall"		"125"
 		"callout_inparents_x"	"c-40"
 		"callout_inparents_y"	"267"
-		
+
 		"TitleLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -4261,7 +4261,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"TextLabel"
 		{
 			"ControlName"	"CExLabel"
@@ -4280,7 +4280,7 @@
 			"wrap"			"1"
 			"fgcolor_override" "46 43 42 255"
 		}
-		
+
 		"CloseButton"
 		{
 			"ControlName"	"CExImageButton"
@@ -4304,16 +4304,16 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"Command"		"close"
-			
+
 			"paintbackground"	"0"
-			
+
 			"defaultFgColor_override" "46 43 42 255"
 			"armedFgColor_override" "80 80 80 255"
 			"depressedFgColor_override" "46 43 42 255"
-			
+
 			"image_drawcolor"	"255 255 255 255" // Main Menu button text color
 			"image_armedcolor"	"242 255 0 255" // Main Menu hovered button text color
-				
+
 			"SubImage"
 			{
 				"ControlName"	"ImagePanel"
@@ -4327,10 +4327,10 @@
 				"enabled"		"1"
 				"image"			"close_button"
 				"scaleImage"	"1"
-			}				
-		}		
+			}
+		}
 	}
-	
+
 	"EventPromo"
 	{
 		"ControlName"	"EditablePanel"
@@ -4432,11 +4432,11 @@
 					"proportionaltoparent"	"1"
 					"command"		"view_update_page"
 					"actionsignallevel"	"4"
-			
+
 					"border_default"	"MainMenuButtonDefault"
 					"border_armed"		"MainMenuButtonArmed"
 					"paintbackground"	"0"
-			
+
 					"image_drawcolor"	"117 107 94 255"
 					"image_armedcolor"	"235 226 202 255"
 				}
@@ -4505,7 +4505,7 @@
 					"image_armedcolor"	"235 226 202 255"
 				}
 			}
-			
+
 			"CyclingAd"
 			{
 				"ControlName"			"CCyclingAdContainerPanel"
@@ -4541,7 +4541,7 @@
 
 		"xpos"			"0"
 		"ypos"			"0"
-		"zpos"			"1"		
+		"zpos"			"1"
 		"wide"			"300"
 		"tall"			"300"
 		"autoResize"		"0"
@@ -4549,7 +4549,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"useparentbg"		"1"
-	
+
 		"inset_eq_x"	"2"
 		"inset_eq_y"	"2"
 
@@ -4566,52 +4566,3 @@
 		}
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
